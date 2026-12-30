@@ -73,7 +73,7 @@ Technical Lead and Senior Software Engineer with **14+ years of experience** arc
 ---
 
 ## Education & Community Leadership
-- **Hanoi University of Industry** — B.S. in Information Technology *(2009 – 2013)*
+- **Hanoi University of Industry** — Engineer's Degree in Information Technology *(2009 – 2013)*
 - **AITI-Aptech** — Higher Diploma in PHP & MySQL, Distinction *(2009 – 2011)*
 - **Community Admin — [Vietnam PHP Community](https://fb.com/groups/133946383481)** *(01/2012 – Present)*: Community administration, technical Q&A, and software engineering knowledge sharing.
 
